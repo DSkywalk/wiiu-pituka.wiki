@@ -1,14 +1,18 @@
 # Wiituka - CPC Emulator
 
 ## 0.98.x
- * Add gamecube pad support.
- * Add left/right arrows (buttons?) in romlist.
- * WestPhaser Support
- * Magnum Support
+ * Add gamecube pad support _- need some tests -_
+ * WestPhaser Support (2 games) _- includes Steve McKeen -_
+ * Magnum Support (11 games)_ - includes Operation Wolf -_
  * USB Support
 
 ## 1.x
- * WiiU Port
+ * WiiU Port - donations: http://wiituka.dantoine.org
+
+## Low
+
+ * Add left/right arrows (buttons?) in romlist.
+
 
 ---
 
@@ -30,5 +34,3 @@ The screenshots will be on SD or take it from the website:
   * Use this screenshot in rom detail to.
   * User can take a screenshot when he made a snapshot.
 
-# Donations!
-http://wiituka.dantoine.org
