@@ -10,7 +10,7 @@
  * WiiU Port - donations: http://wiituka.dantoine.org
 
 ## Low
- * Resolve Gunstick problems with: Guillermo Tell, Solo, Trigger.
+ * Resolve Gunstick problems with: _Guillermo Tell, Solo, Trigger._
  * Add left/right arrows (buttons?) in romlist.
 
 
