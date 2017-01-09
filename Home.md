@@ -3,7 +3,7 @@
 ## 0.98.x
  * Add gamecube pad support _- need some tests -_
  * WestPhaser Support (2 games) _- includes Steve McKeen -_
- * Magnum Support (11 games)_ - includes Operation Wolf -_
+ * Magnum Support (11 games) _ - includes Operation Wolf -_
  * USB Support
 
 ## 1.x
