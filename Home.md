@@ -20,11 +20,11 @@
 
 ### Rom Detail
 
-http://wiituka.googlecode.com/files/wiituka-menu-mockup_rom.png
+https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/wiituka/wiituka-menu-mockup_rom.png
 
 ### Wiituka Mockup Rom List
 
-http://wiituka.googlecode.com/files/wiituka-menu-mockup_romlist.png
+https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/wiituka/wiituka-menu-mockup_romlist.png
 
 
 ### Romlist with screenshots 
